@@ -1,0 +1,17 @@
+
+*.exe
+*.o
+*.obj
+*.dll
+
+
+*.db
+
+
+.vscode/
+.DS_Store
+*.json
+
+build/
+bin/
+__pycache__/
